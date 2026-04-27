@@ -1,0 +1,107 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-test-cpan-meta-json:perl-test-cpan-meta-json:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(IO::File)",
+      "perl(JSON) >= 2.15",
+      "perl(Test::Builder)",
+      "perl(Test::Builder::Tester)",
+      "perl(Test::More)",
+      "perl(strict)",
+      "perl(vars)",
+      "perl(warnings)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Test-CPAN-Meta-JSON@0.16-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c31c58933e7d2264a6ddf296add2dfc658cedf466031f9da2035e27942af5350",
+  "metadata_format": 2,
+  "package_dir": "perl-Test-CPAN-Meta-JSON",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Test-CPAN-Meta-JSON.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Test-CPAN-Meta-JSON-0.16.tar.gz",
+        "gost12": "289bdde599664a1610a4cc7e95a48dca283ae0dcfbbd60a7ea7998a43db49427",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Test-CPAN-Meta-JSON-0.16.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-CPAN-Meta-JSON-0.16.tar.gz",
+        "sha256": "67ac509adffb1d2b256a8f8c0523e00761d960166192c6070298f7088a9ae9c9",
+        "size": 21892,
+        "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-CPAN-Meta-JSON-0.16.tar.gz",
+        "wanted": "Test-CPAN-Meta-JSON-0.16.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.16-1",
+    "gost12": "bdb338fe264d3f8a6c7f191a1eb7170e0c6afc68f55d3ac3f8312a4218706c1d",
+    "license": "Artistic-2.0",
+    "name_tag": "perl-Test-CPAN-Meta-JSON",
+    "preprocessed_sha256": "be3e415a7071f7108917ff224fba656e9d76ee832e8c519d1f8c5b5b53ae35ff",
+    "release": "1",
+    "sha256": "cd4ad0fb3e83eb37e6e8ac5248fbf5b9475eaac44286001fad6aff5486395f0f",
+    "summary": "Validate META.json files in CPAN distributions",
+    "url": "https://metacpan.org/release/Test-CPAN-Meta-JSON",
+    "version": "0.16"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

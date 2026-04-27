@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-CPAN-Meta-JSON"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Test-CPAN-Meta-JSON",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-CPAN-Meta-JSON"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cd4ad0fb3e83eb37e6e8ac5248fbf5b9475eaac44286001fad6aff5486395f0f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c31c58933e7d2264a6ddf296add2dfc658cedf466031f9da2035e27942af5350"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-CPAN-Meta-JSON@0.16-1",
+      "type": "library",
+      "version": "0.16-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "67ac509adffb1d2b256a8f8c0523e00761d960166192c6070298f7088a9ae9c9"
+        }
+      ],
+      "name": "Test-CPAN-Meta-JSON-0.16.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Test/Test-CPAN-Meta-JSON-0.16.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Test-CPAN-Meta-JSON-0.16.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Test-CPAN-Meta-JSON"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "Artistic-2.0"
+          }
+        }
+      ],
+      "name": "perl-Test-CPAN-Meta-JSON",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Test-CPAN-Meta-JSON"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.16-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "cd4ad0fb3e83eb37e6e8ac5248fbf5b9475eaac44286001fad6aff5486395f0f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c31c58933e7d2264a6ddf296add2dfc658cedf466031f9da2035e27942af5350"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Test-CPAN-Meta-JSON@0.16-1",
+      "type": "library",
+      "version": "0.16-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

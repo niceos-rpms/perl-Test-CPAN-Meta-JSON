@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Test-CPAN-Meta-JSON-0.16.tar.gz",
+      "gost12": "289bdde599664a1610a4cc7e95a48dca283ae0dcfbbd60a7ea7998a43db49427",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Test-CPAN-Meta-JSON-0.16.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Test/Test-CPAN-Meta-JSON-0.16.tar.gz",
+      "sha256": "67ac509adffb1d2b256a8f8c0523e00761d960166192c6070298f7088a9ae9c9",
+      "size": 21892,
+      "token": "https://cpan.metacpan.org/modules/by-module/Test/Test-CPAN-Meta-JSON-0.16.tar.gz",
+      "wanted": "Test-CPAN-Meta-JSON-0.16.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Test-CPAN-Meta-JSON",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.16-1",
+    "name": "perl-Test-CPAN-Meta-JSON",
+    "release": "1",
+    "version": "0.16"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Test-CPAN-Meta-JSON.spec",
+    "gost12": "bdb338fe264d3f8a6c7f191a1eb7170e0c6afc68f55d3ac3f8312a4218706c1d",
+    "preprocessed_sha256": "be3e415a7071f7108917ff224fba656e9d76ee832e8c519d1f8c5b5b53ae35ff",
+    "sha256": "cd4ad0fb3e83eb37e6e8ac5248fbf5b9475eaac44286001fad6aff5486395f0f"
+  }
+}
